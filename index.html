@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LLM Comparison Dashboard</title>
+  <link rel="stylesheet" href="C:\Users\A VINAY\Downloads\LLN Comparsion\BACKEND\FRONTEND\static\style.css"/>
+</head>
+<body>
+  <header>
+    <h1>LLM Comparison Dashboard</h1>
+  </header>
+
+  <main>
+    <label for="prompt" class="visually-hidden">Prompt</label>
+    <textarea id="prompt" placeholder="Enter your prompt here..." rows="6"></textarea>
+    <button id="compareBtn" type="button">Compare Models</button>
+
+    <section id="results" aria-live="polite">
+      <div class="model">
+        <h3>OpenAI</h3>
+        <pre id="openai" class="output" aria-label="OpenAI response"></pre>
+      </div>
+
+      <div class="model">
+        <h3>Claude</h3>
+        <pre id="claude" class="output" aria-label="Claude response"></pre>
+      </div>
+
+      <div class="model">
+        <h3>Gemini</h3>
+        <pre id="gemini" class="output" aria-label="Gemini response"></pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="C:\Users\A VINAY\Downloads\LLN Comparsion\BACKEND\FRONTEND\static\script.js" defer></script>
+</body>
+</html>

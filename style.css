@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    background-color: aquamarine;
+}
+
+textarea {
+    width: 100%;
+    height: 100px;
+}
+
+.result {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+pre {
+    background-color: #11f565;
+    padding: 10px;
+    height: 20px;
+    overflow-x: auto;
+}
